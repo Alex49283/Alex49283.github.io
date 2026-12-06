@@ -32,7 +32,6 @@ h1 {
     padding: 2.8rem 1rem 2rem 1rem;
 }
 
-/* Navegación con propiedades puras del temario (inline-block, border-bottom y :hover) */
 nav {
     font-family: "Roboto Condensed", sans-serif;
     background-color: var(--color-caja-clara);
@@ -66,7 +65,6 @@ nav a:hover {
     text-decoration: none;
 }
 
-/* Cuadrado de texto principal más compacto y con mayor margen exterior */
 .Primera,
 .Enlaces {
     background-color: var(--color-caja);
@@ -80,14 +78,14 @@ nav a:hover {
     color: var(--color-texto);
 }
 
-/* Columna izquierda flotante en index.html */
+
 .columna-izquierda {
     float: left;
     margin-right: 0;
     margin-bottom: 2.5rem;
 }
 
-/* Bloques de la columna derecha (formulario + glosario) */
+
 .caja-formulario,
 .caja-lateral {
     float: right;
@@ -143,7 +141,6 @@ nav a:hover {
     text-align: left;
 }
 
-/* Estilos puros del formulario */
 .caja-formulario fieldset {
     border: 1px solid var(--color-borde);
     padding: 0.9rem;
@@ -211,7 +208,6 @@ nav a:hover {
     background-color: var(--color-primario-oscuro);
 }
 
-/* Lista de definición del glosario lateral */
 .glosario-ia {
     margin-top: 0.7rem;
 }
@@ -233,7 +229,6 @@ nav a:hover {
     color: #e2ebf5;
 }
 
-/* Listas y tabla dentro del cuadrado */
 .lista-destacada {
     margin: 0.9rem 0 0.9rem 1.4rem;
     text-align: left;
@@ -281,7 +276,6 @@ nav a:hover {
     background-color: var(--color-caja-clara);
 }
 
-/* Imágenes */
 figure {
     margin: 1.3rem auto;
     text-align: center;
@@ -293,6 +287,12 @@ img {
     height: auto;
     margin: 0 auto;
 }
+.imagen-principal {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
 
 figcaption {
     font-size: 0.82rem;
@@ -301,7 +301,6 @@ figcaption {
     color: #c5d1de;
 }
 
-/* Footer y redes sociales */
 footer {
     clear: both;
     background-color: var(--color-caja);
@@ -326,12 +325,10 @@ footer {
     height: 28px;
 }
 
-/* Migas de pan */
 #migas, a {
     color: var(--color-texto);
 }
 
-/* Enlace al siguiente nivel del silo sin bordes */
 .Primera p.siguiente-nivel {
     margin-top: 1.8rem;
     text-align: right;
