@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelos de Lenguaje (LLM) | Funcionamiento, Tokens y Transformers</title>
+    <meta name="description" content="Descubre cómo funcionan los grandes modelos de lenguaje (LLM), qué son los tokens y embeddings, la arquitectura Transformers y su relación con la familia GPT.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://alex49283.github.io/modelos-lenguaje.html">
+
+    <link rel="icon" type="image/x-icon" href="favicons/favicon.ico?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono|Roboto+Condensed">
+    <link rel="stylesheet" href="estilos.css" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>Modelos de Lenguaje (LLM)</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="modelos.html">Modelos</a></li>
+                <li><a href="futuro.html">Futuro</a></li>
+                <li><a href="enlaces.html">Enlaces</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p id="migas">
+            <a href="index.html">Home</a> &gt; 
+            <a href="modelos.html">Modelos</a> &gt; 
+            <a href="modelos-lenguaje.html">Modelos de Lenguaje (LLM)</a>
+        </p>
+
+        <div class="Primera">
+            <section>
+                <h2>¿Qué son los Modelos de Lenguaje de Gran Tamaño?</h2>
+
+                <p>Los modelos de lenguaje de gran tamaño, conocidos mundialmente por sus siglas en inglés como LLM (Large Language Models), son sistemas de aprendizaje profundo especializados en comprender, procesar y generar lenguaje humano con un nivel de naturalidad sin precedentes. Para lograrlo, se entrenan con colecciones gigantescas de texto extraídas de libros, enciclopedias, artículos académicos, código fuente y millones de páginas web.</p>
+
+                <p>En esencia, un modelo de lenguaje funciona como un motor de predicción contextual extremadamente sofisticado. Dada una secuencia inicial de palabras, el modelo calcula las probabilidades matemáticas de cuál debería ser la siguiente palabra más coherente, repitiendo este proceso palabra tras palabra hasta construir párrafos completos, respuestas detalladas o programas informáticos funcionales.</p>
+
+                <p>Aunque su mecanismo interno se basa en el cálculo estadístico sobre redes neuronales, al aumentar drásticamente el volumen de datos de entrenamiento y el tamaño de la red surgen lo que los investigadores denominan capacidades emergentes: habilidades complejas como traducir entre decenas de idiomas, resumir textos técnicos, resolver acertijos lógicos o adaptar el tono de redacción sin haber sido entrenados específicamente para ello.</p>
+            </section>
+
+            <section>
+                <h2>Tokens y representaciones matemáticas del significado</h2>
+
+                <p>Los ordenadores no comprenden las letras ni las palabras tal y como las leemos las personas, por lo que antes de procesar cualquier texto un LLM debe convertirlo en números. El primer paso consiste en dividir las frases en pequeñas piezas llamadas <strong>tokens</strong>. Un token puede corresponder a una palabra corta completa, a la raíz de una palabra larga, a un signo de puntuación o incluso a un espacio en blanco.</p>
+
+                <p>Una vez que el texto se ha fragmentado en tokens, cada uno de ellos se transforma en una lista de cientos o miles de números llamada vector o <em>embedding</em>. Estos vectores sitúan cada concepto dentro de un mapa matemático multidimensional donde las palabras con significados cercanos se encuentran muy próximas entre sí.</p>
+
+                <p>Gracias a esta representación geométrica del lenguaje, el modelo puede realizar operaciones conceptuales con palabras, entendiendo por ejemplo que la relación entre «rey» y «reina» es equivalente a la que existe entre «hombre» y «mujer», o que «Madrid» guarda con «España» el mismo vínculo que «París» con «Francia».</p>
+
+                <figure>
+                    <img src="imagenes/1QVXvydRMEWTWiUP42bYBAg.webp" alt="Ilustración visual sobre procesamiento del lenguaje natural y fragmentación de texto en tokens" width="800" height="450" loading="eager">
+                    <figcaption>Procesamiento matemático del lenguaje natural y descomposición en tokens</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>La revolución de la arquitectura Transformer</h2>
+
+                <p>Durante muchos años, los modelos lingüísticos leían las frases de forma estrictamente secuencial, palabra por palabra de izquierda a derecha. Este método tenía un grave inconveniente: cuando una frase o un documento era muy largo, el sistema tendía a «olvidar» lo que había leído al principio, perdiendo coherencia en textos extensos y haciendo muy lento el entrenamiento.</p>
+
+                <p>Todo cambió en 2017 con la publicación del artículo científico <em>Attention Is All You Need</em>, que introdujo la arquitectura <strong>Transformer</strong>. Su gran innovación fue el mecanismo de autoatención (<em>self-attention</em>), una técnica que permite al modelo analizar todas las palabras de una frase simultáneamente y calcular qué grado de importancia tiene cada palabra respecto a todas las demás, sin importar la distancia que las separe.</p>
+
+                <p>Por ejemplo, en la oración «El robot no cruzó la calle porque estaba demasiado cansado», el mecanismo de autoatención permite al modelo vincular inmediatamente la palabra «cansado» con «robot» y no con «calle». Además, al procesar las palabras en paralelo en lugar de una por una, los Transformers permitieron aprovechar al máximo los superordenadores actuales.</p>
+            </section>
+
+            <section>
+                <h2>Entrenamiento en dos fases: preentrenamiento y ajuste fino</h2>
+
+                <p>La creación de un gran modelo de lenguaje se divide habitualmente en dos etapas muy diferenciadas. La primera es el preentrenamiento no supervisado, la fase más costosa computacionalmente, donde el modelo lee miles de millones de palabras ocultando partes del texto para intentar adivinarlas. Aquí es donde el sistema absorbe conocimiento general sobre el mundo, gramática y razonamiento básico.</p>
+
+                <p>Sin embargo, un modelo recién salido del preentrenamiento no sabe mantener una conversación útil; si le haces una pregunta, puede que simplemente responda con otra pregunta parecida porque es lo que ha visto en internet. Por ello es indispensable una segunda fase llamada ajuste fino (<em>fine-tuning</em>), donde se le entrena con ejemplos específicos de preguntas y respuestas bien estructuradas para enseñarle a comportarse como un asistente.</p>
+
+                <figure>
+                    <img src="imagenes/images.webp" alt="Clúster de servidores y procesadores de supercomputación sobre fondo oscuro para entrenar grandes modelos de lenguaje" width="800" height="450" loading="lazy">
+                    <figcaption>Infraestructura de supercomputación necesaria para entrenar modelos con miles de millones de parámetros</figcaption>
+                </figure>
+            </section>
+
+            <section>
+                <h2>De la arquitectura Transformer a la carrera por los grandes modelos</h2>
+
+                <p>El descubrimiento de los Transformers desencadenó una auténtica revolución científica e industrial. Los investigadores comprobaron que, siguiendo unas leyes de escala muy precisas, cuanto mayor era el tamaño del modelo y más datos de calidad recibía, más inteligente y versátil se volvía.</p>
+
+                <p>Dentro de esta nueva generación de sistemas lingüísticos, hubo una familia de modelos desarrollada por OpenAI que lideró este cambio de paradigma y marcó el estándar de toda la industria.</p>
+
+                <p class="siguiente-nivel">
+                 <a href="familia-gpt.html">Descubre la Familia GPT de OpenAI &rarr;</a>
+                 </p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Comparte nuestra página:</p>
+        <ul class="redes-sociales">
+            <li>
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Falex49283.github.io%2Fmodelos-lenguaje.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.png" alt="Facebook" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/intent/post?url=https%3A%2F%2Falex49283.github.io%2Fmodelos-lenguaje.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/twitter.webp" alt="Compartir en X" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Falex49283.github.io%2Fmodelos-lenguaje.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/linkedin.webp" alt="Compartir en LinkedIn" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>

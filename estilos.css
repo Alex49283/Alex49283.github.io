@@ -1,121 +1,354 @@
+:root {
+    font-size: 15px;
+    --color-fondo: #000000;
+    --color-caja: #0d1821;
+    --color-caja-clara: #142433;
+    --color-primario: #0148e0;
+    --color-primario-oscuro: #002b8a;
+    --color-acento: #4da3ff;
+    --color-texto: #ffffff;
+    --color-borde: rgb(78, 78, 78);
+}
 
-body{
+* {
+    box-sizing: border-box;
     margin: 0;
-    background-color: black;
-}
-header{
-    
+    padding: 0;
 }
 
-h1{
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+h1 {
     font-family: "Roboto Mono", monospace;
-    color: white;
-    background-color:#0d1821;
+    color: var(--color-texto);
+    background-color: var(--color-caja);
     text-align: center;
-    font-size:50px;
-    padding:0;
-    margin:0;
-    margin-bottom:0px;
-    padding:60px;
-   
+    font-size: clamp(1.8rem, 2.6rem, 3rem);
+    padding: 2.8rem 1rem 2rem 1rem;
 }
 
-.Primera{
-    background-color: #0d1821;
-    border: solid 2px rgb(78, 78, 78);
+/* Navegación con propiedades puras del temario (inline-block, border-bottom y :hover) */
+nav {
+    font-family: "Roboto Condensed", sans-serif;
+    background-color: var(--color-caja-clara);
+    border-top: 1px solid var(--color-borde);
+    border-bottom: 2px solid var(--color-primario);
     text-align: center;
-    padding:20px;
-    margin-top:50px;
-    margin-left:150px;
-    margin-right:900px;
-    color: white;
 }
-.Enlaces{
-    background-color: #0d1821;
-    border: solid 5px black;
+
+nav ul {
+    list-style-type: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 0.5rem;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 1.25rem;
+    padding: 0.65rem 1.2rem;
+    border-bottom: 4px solid transparent;
+}
+
+nav a:hover {
+    background-color: var(--color-caja);
+    color: var(--color-acento);
+    border-bottom: 4px solid var(--color-acento);
+    text-decoration: none;
+}
+
+/* Cuadrado de texto principal más compacto y con mayor margen exterior */
+.Primera,
+.Enlaces {
+    background-color: var(--color-caja);
+    border: 2px solid var(--color-borde);
+    width: 46%;
+    min-width: 310px;
+    margin-top: 2.5rem;
+    margin-left: 10%;
+    margin-right: auto;
+    padding: 1.6rem;
+    color: var(--color-texto);
+}
+
+/* Columna izquierda flotante en index.html */
+.columna-izquierda {
+    float: left;
+    margin-right: 0;
+    margin-bottom: 2.5rem;
+}
+
+/* Bloques de la columna derecha (formulario + glosario) */
+.caja-formulario,
+.caja-lateral {
+    float: right;
+    clear: right;
+    background-color: var(--color-caja);
+    border: 2px solid var(--color-borde);
+    width: 31%;
+    min-width: 270px;
+    margin-right: 10%;
+    padding: 1.6rem;
+    color: var(--color-texto);
+}
+
+.caja-formulario {
+    margin-top: 4rem;
+    margin-bottom: 1.8rem;
+}
+
+.caja-lateral {
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+}
+
+.Primera h2,
+.caja-formulario h2,
+.caja-lateral h2 {
+    font-family: "Roboto Condensed", sans-serif;
+    color: var(--color-acento);
+    font-size: 1.45rem;
     text-align: center;
-    padding:20px;
-    margin-top:50px;
-    margin-left:150px;
-    margin-right:1000px;
-    color: white;
+    margin-top: 1.6rem;
+    margin-bottom: 0.7rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--color-borde);
 }
+
+.Primera section:first-child h2,
+.caja-formulario h2:first-child,
+.caja-lateral h2:first-child {
+    margin-top: 0;
+}
+
+.Primera p {
+    font-size: 1rem;
+    margin-bottom: 0.95rem;
+    text-align: justify;
+}
+
+.caja-formulario p,
+.caja-lateral p {
+    font-size: 0.94rem;
+    margin-bottom: 0.85rem;
+    text-align: left;
+}
+
+/* Estilos puros del formulario */
+.caja-formulario fieldset {
+    border: 1px solid var(--color-borde);
+    padding: 0.9rem;
+    margin-bottom: 1rem;
+    background-color: var(--color-caja-clara);
+}
+
+.caja-formulario legend {
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    color: var(--color-acento);
+    padding: 0 0.45rem;
+    font-size: 1.05rem;
+}
+
+.caja-formulario label {
+    display: inline-block;
+    margin-bottom: 0.25rem;
+    font-size: 0.92rem;
+}
+
+.caja-formulario input[type="text"],
+.caja-formulario input[type="email"],
+.caja-formulario select,
+.caja-formulario textarea {
+    width: 100%;
+    padding: 0.5rem;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.92rem;
+}
+
+.caja-formulario input[type="text"]:focus,
+.caja-formulario input[type="email"]:focus,
+.caja-formulario select:focus,
+.caja-formulario textarea:focus {
+    outline: 2px solid var(--color-acento);
+}
+
+.caja-formulario input[type="radio"],
+.caja-formulario input[type="checkbox"] {
+    margin-right: 0.35rem;
+}
+
+.caja-formulario .opcion-linea {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.caja-formulario button {
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    border: 1px solid var(--color-acento);
+    padding: 0.6rem 1.1rem;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 0.5rem;
+}
+
+.caja-formulario button:hover {
+    background-color: var(--color-primario-oscuro);
+}
+
+/* Lista de definición del glosario lateral */
+.glosario-ia {
+    margin-top: 0.7rem;
+}
+
+.glosario-ia dt {
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    color: var(--color-acento);
+    font-size: 1.05rem;
+    margin-top: 0.85rem;
+}
+
+.glosario-ia dd {
+    font-size: 0.92rem;
+    margin-left: 0.9rem;
+    margin-top: 0.2rem;
+    padding-left: 0.65rem;
+    border-left: 2px solid var(--color-primario);
+    color: #e2ebf5;
+}
+
+/* Listas y tabla dentro del cuadrado */
+.lista-destacada {
+    margin: 0.9rem 0 0.9rem 1.4rem;
+    text-align: left;
+}
+
+.lista-destacada li {
+    margin-bottom: 0.45rem;
+    font-size: 0.95rem;
+}
+
+.lista-destacada a {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+.lista-destacada a:hover {
+    text-decoration: underline;
+}
+
+.tabla-comparativa {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.1rem 0;
+    font-size: 0.9rem;
+}
+
+.tabla-comparativa caption {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: var(--color-acento);
+}
+
+.tabla-comparativa th,
+.tabla-comparativa td {
+    border: 1px solid var(--color-borde);
+    padding: 0.55rem;
+    text-align: left;
+}
+
+.tabla-comparativa th {
+    background-color: var(--color-primario);
+}
+
+.tabla-comparativa tbody tr:nth-child(even) {
+    background-color: var(--color-caja-clara);
+}
+
+/* Imágenes */
+figure {
+    margin: 1.3rem auto;
+    text-align: center;
+}
+
 img {
     display: block;
     max-width: 100%;
     height: auto;
-    margin: 0px auto;
-}
-p{ 
-    font-size:20px;
-}
-nav{
-    font-family: "Roboto Condensed", sans-serif;
-    background-color:#0148e0;
-    padding: 10px;
-    text-align: center;
-    margin-top: 0;
-}
-nav a{
-    color: white;
-    text-decoration: none;
-    font-size: 30px;
-    margin-top: 0;
-    margin-right:100px;
-}
-nav a:hover{
-    text-decoration: underline;
-    text-decoration-color:white ;
-}
-:root{
-    font-size:20px;
-    --color1:#090152;
-    --color2:blue;
-    --color3:green;
+    margin: 0 auto;
 }
 
+figcaption {
+    font-size: 0.82rem;
+    font-style: italic;
+    margin-top: 0.45rem;
+    color: #c5d1de;
+}
+
+/* Footer y redes sociales */
+footer {
+    clear: both;
+    background-color: var(--color-caja);
+    border-top: 2px solid var(--color-primario);
+    text-align: center;
+    padding: 1.3rem;
+    margin-top: 2.5rem;
+}
 
 .redes-sociales {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+    list-style-type: none;
+    margin-top: 0.7rem;
 }
 
-.redes-sociales a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+.redes-sociales li {
+    display: inline-block;
+    margin: 0 0.7rem;
 }
 
 .redes-sociales img {
-    width: 30px !important;
-    height: 30px !important;
-    max-width: 30px;
-    object-fit: contain;
-    display: block;
-}
-#migas, a{
-    color: white;
-
-}
-.indice-modelos {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-    margin: 20px auto;
+    width: 28px;
+    height: 28px;
 }
 
-.indice-modelos a {
-    display: block;
-    color: white;
+/* Migas de pan */
+#migas, a {
+    color: var(--color-texto);
+}
+
+/* Enlace al siguiente nivel del silo sin bordes */
+.Primera p.siguiente-nivel {
+    margin-top: 1.8rem;
+    text-align: right;
+}
+
+.siguiente-nivel a {
+    display: inline-block;
+    background-color: var(--color-caja-clara);
+    color: var(--color-acento);
+    padding: 0.5rem 1rem;
     text-decoration: none;
-    font-size: 20px;
-    padding: 10px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-size: 1.05rem;
 }
 
-.indice-modelos a:hover {
-    color: #0148e0;
+.siguiente-nivel a:hover {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
     text-decoration: underline;
 }

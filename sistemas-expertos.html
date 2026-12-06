@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Sistemas Expertos | Historia de la IA</title>
+    <meta name="description" content="Historia y funcionamiento detallado de los sistemas expertos de los años 70 y 80, el papel de los ingenieros del conocimiento, casos reales como MYCIN y XCON y su declive.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://alex49283.github.io/sistemas-expertos.html">
+
+    <meta property="og:title" content="La Época de los Sistemas Expertos">
+    <meta property="og:description" content="Programas basados en reglas lógicas que impulsaron la inteligencia artificial en los años ochenta.">
+    <meta property="og:image" content="https://alex49283.github.io/imagenes/Imagen%20robot%20escritotio.webp">
+    <meta property="og:url" content="https://alex49283.github.io/sistemas-expertos.html">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/x-icon" href="favicons/favicon.ico?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono|Roboto+Condensed">
+    <link rel="stylesheet" href="estilos.css" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>IA: Historia, Evolución y Futuro</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="modelos.html">Modelos</a></li>
+                <li><a href="futuro.html">Futuro</a></li>
+                <li><a href="enlaces.html">Enlaces</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p id="migas"><a href="index.html">Home</a> &gt; <a href="historia.html">Historia</a> &gt; Sistemas Expertos</p>
+
+        <div class="Primera">
+            <section>
+                <h2>Un cambio de enfoque: de la inteligencia general a la especialización</h2>
+
+                <p>Después del primer invierno de la inteligencia artificial a mediados de los años setenta, la comunidad científica comprendió que intentar construir máquinas capaces de resolver cualquier problema humano era inviable con la tecnología disponible. Investigadores como <strong>Edward Feigenbaum</strong> propusieron un giro radical: en lugar de buscar algoritmos generales de razonamiento, el verdadero poder de un programa residía en la cantidad de conocimiento especializado que tuviera sobre un tema concreto.</p>
+
+                <p>Bajo esta filosofía nacieron los <strong>sistemas expertos</strong>, programas diseñados para reproducir el criterio y la toma de decisiones de un especialista humano dentro de un campo muy acotado, como el diagnóstico médico, el análisis químico, la configuración de equipos informáticos o la exploración minera.</p>
+
+                <p>Durante la década de 1980, los sistemas expertos sacaron la inteligencia artificial de las universidades y la llevaron por primera vez al mundo empresarial. Grandes bancos, aseguradoras, fábricas y hospitales invirtieron cientos de millones de dólares en desarrollar sus propios sistemas porque permitían conservar la experiencia de sus mejores técnicos y acelerar tareas complejas.</p>
+            </section>
+
+            <section>
+                <h2>Arquitectura interna y el trabajo de los ingenieros del conocimiento</h2>
+
+                <figure class="imagen-contenido">
+                    <img src="imagenes/ordenadores-antiguos.webp" alt="Sala de grandes ordenadores de los años setenta con unidades de cinta magnética" width="600" height="450" loading="lazy">
+                    <figcaption>Los sistemas expertos de los años setenta y ochenta requerían grandes equipos especializados para procesar miles de reglas.</figcaption>
+                </figure>
+
+                <p>A diferencia de los modelos actuales que aprenden solos analizando millones de ejemplos, un sistema experto no tenía capacidad de aprendizaje autónomo. Todo su saber debía extraerse de personas reales mediante un proceso lento llamado <strong>ingeniería del conocimiento</strong>. Los ingenieros entrevistaban durante meses a médicos, químicos o ingenieros veteranos para convertir su intuición profesional en cientos o miles de reglas condicionales del tipo <em>«si se cumple la condición A y la condición B, entonces existe un 80 % de probabilidad de que ocurra C»</em>.</p>
+
+                <p>Para que el programa pudiera utilizar esa información sin mezclar los datos con la lógica de programación, los sistemas expertos se dividían en tres módulos bien diferenciados:</p>
+
+                <ul class="lista-destacada">
+                    <li><strong>Base de conocimiento:</strong> funcionaba como la biblioteca especializada del sistema. Almacenaba todos los hechos comprobados, las propiedades de los objetos del dominio y el conjunto completo de reglas lógicas escritas por los expertos.</li>
+                    <li><strong>Motor de inferencia:</strong> era el cerebro lógico del programa. Cuando un usuario introducía los datos de un problema nuevo, el motor recorría la base de conocimiento encadenando reglas hacia delante o hacia atrás hasta deducir una conclusión o pedir información adicional.</li>
+                    <li><strong>Módulo de explicación e interfaz:</strong> una de las grandes ventajas de estos sistemas era que podían mostrar al usuario qué cadena de reglas habían seguido para llegar a un diagnóstico, algo fundamental para que un médico o ingeniero pudiera confiar en la recomendación.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Casos históricos que demostraron su utilidad</h2>
+
+                <p>A lo largo de los años setenta y ochenta se crearon cientos de sistemas expertos, pero cuatro proyectos destacaron por su impacto científico y comercial:</p>
+
+                <ul class="lista-destacada">
+                    <li><strong>DENDRAL (1965-1975):</strong> desarrollado en la Universidad de Stanford por Edward Feigenbaum, Bruce Buchanan y Joshua Lederberg, fue el pionero de esta corriente. Analizaba datos obtenidos mediante espectrometría de masas para deducir la estructura molecular de compuestos químicos orgánicos desconocidos, alcanzando una precisión comparable a la de químicos expertos.</li>
+                    <li><strong>MYCIN (1972):</strong> creado también en Stanford para apoyar a los médicos en el diagnóstico de infecciones bacterianas graves en la sangre y meningitis. Contenía unas 600 reglas lógicas, hacía preguntas sobre los síntomas y análisis del paciente, identificaba la bacteria más probable y calculaba el antibiótico y la dosis exacta ajustada al peso corporal. En pruebas ciegas llegó a superar a médicos no especializados, aunque nunca se usó de forma rutinaria por cuestiones legales y éticas sobre la responsabilidad médica.</li>
+                    <li><strong>XCON o R1 (1980):</strong> fue uno de los mayores éxitos comerciales de la historia de la IA simbólica. La empresa Digital Equipment Corporation lo utilizó para revisar cada pedido de ordenadores VAX y comprobar que todos los cables, tarjetas y componentes elegidos por el cliente fueran compatibles entre sí, ahorrando decenas de millones de dólares anuales en errores de montaje.</li>
+                    <li><strong>PROSPECTOR (1976):</strong> diseñado por el Instituto de Investigación de Stanford para evaluar terrenos geológicos. Se hizo famoso tras analizar datos de una zona del estado de Washington y predecir con éxito la existencia de un importante yacimiento de molibdeno que había pasado desapercibido.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>La caída de las máquinas Lisp y el segundo invierno de la IA</h2>
+
+                <p>A mediados de los años ochenta parecía que los sistemas expertos dominarían toda la informática empresarial. Incluso surgieron empresas dedicadas exclusivamente a fabricar ordenadores especializados llamados <strong>máquinas Lisp</strong>, diseñados para ejecutar este tipo de programas mucho más rápido que los equipos convencionales.</p>
+
+                <p>Sin embargo, hacia finales de la década el modelo empezó a mostrar graves problemas estructurales. En primer lugar, mantener actualizada una base con cinco mil o diez mil reglas manuales se volvía casi imposible: modificar una regla antigua podía provocar efectos inesperados en otras decenas de reglas conectadas. En segundo lugar, estos programas eran extremadamente rígidos; bastaba con que un caso real se saliera ligeramente de lo previsto para que el sistema fallara por completo sin tener sentido común para detectar el error.</p>
+
+                <p>Al mismo tiempo, los ordenadores personales estándar basados en microprocesadores de Intel y estaciones de trabajo de Sun Microsystems se volvieron más baratos y potentes que las costosas máquinas Lisp especializadas. El mercado de hardware dedicado a la IA se desplomó en pocos años, provocando el <strong>segundo invierno de la IA</strong> y demostrando que el futuro pasaba por algoritmos capaces de aprender solos a partir de datos reales.</p>
+            </section>
+
+            <p class="siguiente-nivel">
+                <a href="aprendizaje-automatico.html">Siguiente: El auge del aprendizaje automático (Machine Learning) &rarr;</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Comparte nuestra página:</p>
+
+        <ul class="redes-sociales">
+            <li>
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Falex49283.github.io%2Fsistemas-expertos.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.png" alt="Facebook" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/intent/post?url=https%3A%2F%2Falex49283.github.io%2Fsistemas-expertos.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/twitter.webp" alt="Compartir en X" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Falex49283.github.io%2Fsistemas-expertos.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/linkedin.webp" alt="Compartir en LinkedIn" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>

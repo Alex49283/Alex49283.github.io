@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Revolución de la IA Generativa | Historia de la IA</title>
+    <meta name="description" content="Cómo la arquitectura Transformer de 2017 y los modelos de difusión dieron origen a los grandes modelos de lenguaje y a la inteligencia artificial generativa moderna.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://alex49283.github.io/revolucion-generativa.html">
+
+    <meta property="og:title" content="La Revolución de la IA Generativa">
+    <meta property="og:description" content="De los Transformers a los modelos capaces de crear texto, imágenes, audio y vídeo.">
+    <meta property="og:image" content="https://alex49283.github.io/imagenes/Imagen%20robot%20escritotio.webp">
+    <meta property="og:url" content="https://alex49283.github.io/revolucion-generativa.html">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/x-icon" href="favicons/favicon.ico?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Mono|Roboto+Condensed">
+    <link rel="stylesheet" href="estilos.css" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>IA: Historia, Evolución y Futuro</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="modelos.html">Modelos</a></li>
+                <li><a href="futuro.html">Futuro</a></li>
+                <li><a href="enlaces.html">Enlaces</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p id="migas"><a href="index.html">Home</a> &gt; <a href="historia.html">Historia</a> &gt; <a href="sistemas-expertos.html">Sistemas Expertos</a> &gt; <a href="aprendizaje-automatico.html">Aprendizaje Automático</a> &gt; Revolución Generativa</p>
+
+        <div class="Primera">
+            <section>
+                <h2>El problema del lenguaje y la arquitectura Transformer de 2017</h2>
+
+                <p>Aunque el aprendizaje profundo había logrado resultados extraordinarios reconociendo imágenes y sonidos, comprender y generar textos largos seguía siendo uno de los mayores retos de la informática. Hasta 2017, los modelos de lenguaje utilizaban redes neuronales recurrentes que procesaban las palabras de forma secuencial, una detrás de otra. Este método tenía dos grandes inconvenientes: por un lado, cuando una frase era larga, el sistema iba perdiendo la pista de las primeras palabras; por otro, al trabajar paso a paso, no se podía aprovechar toda la potencia paralela de las tarjetas gráficas modernas.</p>
+
+                <p>En junio de 2017, un equipo de ocho investigadores publicó el artículo científico titulado <em>Attention Is All You Need</em>, donde presentaban una arquitectura radicalmente distinta llamada <strong>Transformer</strong>. Su pieza clave era el mecanismo de <strong>autoatención</strong>, que permite al modelo observar todas las palabras de una oración o documento al mismo tiempo y calcular qué términos tienen más relación entre sí, sin importar lo separados que estén.</p>
+
+                <p>Gracias a esta arquitectura, los laboratorios pudieron entrenar modelos cada vez más grandes utilizando miles de procesadores en paralelo y alimentándolos con enormes colecciones de libros, artículos científicos, enciclopedias y páginas web.</p>
+            </section>
+
+            <section>
+                <h2>De clasificar datos a crear contenido original</h2>
+
+                <figure class="imagen-contenido">
+                    <img src="imagenes/red-neuronal-generativa.webp" alt="Ilustración de una red neuronal artificial moderna con múltiples capas conectadas" width="600" height="450" loading="lazy">
+                    <figcaption>Los modelos basados en Transformers procesan relaciones complejas para generar texto, imagen y audio.</figcaption>
+                </figure>
+
+                <p>Durante más de sesenta años, casi toda la inteligencia artificial había sido analítica o discriminativa: su trabajo consistía en observar un dato existente y asignarle una etiqueta, como decidir si una radiografía mostraba una fractura, filtrar correo basura o predecir si un cliente cancelaría una suscripción.</p>
+
+                <p>Con la expansión de los Transformers y el desarrollo paralelo de los llamados <strong>modelos de difusión</strong> para imagen, nació la <strong>inteligencia artificial generativa</strong>, capaz de aprender la estructura profunda de los datos y producir contenido completamente original en múltiples formatos:</p>
+
+                <ul class="lista-destacada">
+                    <li><strong>Grandes modelos de lenguaje (LLM):</strong> sistemas entrenados con miles de millones de palabras capaces de mantener conversaciones coherentes, resumir informes técnicos, redactar textos adaptados a distintos tonos, traducir idiomas con matices naturales y escribir o depurar código informático.</li>
+                    <li><strong>Generación de imágenes y vídeo:</strong> los modelos de difusión aprenden a eliminar gradualmente el ruido visual de una imagen hasta construir fotografías fotorrealistas, ilustraciones artísticas o secuencias de vídeo en movimiento a partir de una simple frase descriptiva.</li>
+                    <li><strong>Síntesis de voz y composición musical:</strong> herramientas capaces de generar locuciones humanas con entonación natural, traducir vídeos conservando la voz original del hablante o crear pistas musicales completas con distintos instrumentos.</li>
+                    <li><strong>Sistemas multimodales:</strong> modelos recientes que ya no trabajan por separado con cada formato, sino que integran texto, imágenes, audio y vídeo en una misma arquitectura, pudiendo analizar una fotografía o un gráfico y explicarlo al instante.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>El salto al gran público y la democratización de la IA</h2>
+
+                <p>Hasta finales de 2022, utilizar modelos avanzados de procesamiento del lenguaje seguía siendo una tarea reservada a programadores e investigadores que trabajaban con interfaces técnicas. Sin embargo, en noviembre de 2022, la publicación de asistentes conversacionales gratuitos y accesibles desde cualquier navegador web provocó un fenómeno histórico: en apenas dos meses superaron los cien millones de usuarios activos, convirtiéndose en la aplicación de consumo con el crecimiento más rápido registrado hasta entonces.</p>
+
+                <p>A partir de ese momento, empresas tecnológicas, universidades y comunidades de código abierto lanzaron decenas de modelos cada vez más eficientes, capaces incluso de ejecutarse directamente en ordenadores personales y teléfonos móviles sin depender siempre de grandes centros de datos.</p>
+            </section>
+
+            <section>
+                <h2>Setenta años de evolución continua</h2>
+
+                <p>Si miramos atrás desde los planteamientos teóricos de Alan Turing en 1950 y la Conferencia de Dartmouth en 1956 hasta los modelos multimodales actuales, la historia de la inteligencia artificial demuestra que el progreso nunca ha sido lineal. Cada etapa —desde las reglas simbólicas y los sistemas expertos hasta el aprendizaje profundo y los Transformers— aportó lecciones fundamentales sobre cómo representar el conocimiento y cómo aprender de los datos.</p>
+
+                <p>Hoy, tras más de siete décadas de investigación, la inteligencia artificial ha dejado de ser una promesa de laboratorio para convertirse en una infraestructura cotidiana que acompaña el estudio, la ciencia, la medicina y el trabajo diario de millones de personas.</p>
+            </section>
+
+            <p class="siguiente-nivel">
+                <a href="historia.html">&larr; Volver al inicio de Historia</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Comparte nuestra página:</p>
+
+        <ul class="redes-sociales">
+            <li>
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Falex49283.github.io%2Frevolucion-generativa.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/facebook.png" alt="Facebook" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+            <li>
+                <a href="https://x.com/intent/post?url=https%3A%2F%2Falex49283.github.io%2Frevolucion-generativa.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/twitter.webp" alt="Compartir en X" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Falex49283.github.io%2Frevolucion-generativa.html" target="_blank" rel="noopener noreferrer">
+                    <img src="imagenes/linkedin.webp" alt="Compartir en LinkedIn" width="30" height="30" loading="lazy">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>
